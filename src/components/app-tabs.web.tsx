@@ -27,6 +27,9 @@ export default function AppTabs() {
           <TabTrigger name="contacts" href="/contacts" asChild>
             <TabButton>Contacts</TabButton>
           </TabTrigger>
+          <TabTrigger name="support" href="/support" asChild>
+            <TabButton>Support</TabButton>
+          </TabTrigger>
         </CustomTabList>
       </TabList>
     </Tabs>
